@@ -1,0 +1,5 @@
+# Add your project's dependencies below. Example:
+flask
+opencv-python
+mfrc522
+pyfingerprint
